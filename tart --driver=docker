@@ -1,0 +1,22 @@
+[0;1;32m●[0m docker.service - Docker Application Container Engine
+     Loaded: loaded (]8;;file://ciscoDev/usr/lib/systemd/system/docker.service/usr/lib/systemd/system/docker.service]8;;; [0;1;32menabled[0m; preset: [0;1;32menabled[0m)
+     Active: [0;1;32mactive (running)[0m since Mon 2025-11-03 17:42:10 GMT; 34min ago
+TriggeredBy: [0;1;32m●[0m docker.socket
+       Docs: ]8;;https://docs.docker.comhttps://docs.docker.com]8;;
+   Main PID: 1627 (dockerd)
+      Tasks: 12
+     Memory: 107.2M (peak: 109.2M)
+        CPU: 1.933s
+     CGroup: /system.slice/docker.service
+             └─[0;38;5;245m1627 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock[0m
+
+Nov 03 17:41:46 ciscoDev dockerd[1627]: time="2025-11-03T17:41:46.418985811Z" level=info msg="Creating a containerd client" address=/run/containerd/containerd.sock timeout=1m0s
+Nov 03 17:41:48 ciscoDev dockerd[1627]: time="2025-11-03T17:41:48.936473909Z" level=info msg="[graphdriver] using prior storage driver: overlay2"
+Nov 03 17:41:53 ciscoDev dockerd[1627]: time="2025-11-03T17:41:53.848313431Z" level=info msg="Loading containers: start."
+Nov 03 17:41:59 ciscoDev dockerd[1627]: time="2025-11-03T17:41:59.803694632Z" level=info msg="Loading containers: done."
+Nov 03 17:42:00 ciscoDev dockerd[1627]: time="2025-11-03T17:42:00.842957588Z" level=info msg="Docker daemon" commit=f8215cc containerd-snapshotter=false storage-driver=overlay2 version=28.5.1
+Nov 03 17:42:00 ciscoDev dockerd[1627]: time="2025-11-03T17:42:00.947555649Z" level=info msg="Initializing buildkit"
+Nov 03 17:42:10 ciscoDev dockerd[1627]: time="2025-11-03T17:42:10.560852959Z" level=info msg="Completed buildkit initialization"
+Nov 03 17:42:10 ciscoDev dockerd[1627]: time="2025-11-03T17:42:10.814060684Z" level=info msg="Daemon has completed initialization"
+Nov 03 17:42:10 ciscoDev dockerd[1627]: time="2025-11-03T17:42:10.814189888Z" level=info msg="API listen on /run/docker.sock"
+Nov 03 17:42:10 ciscoDev systemd[1]: Started docker.service - Docker Application Container Engine.
